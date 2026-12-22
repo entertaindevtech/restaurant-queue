@@ -1,0 +1,105 @@
+/* Second host desk design, opened with /staff?v=2. Layered over desk.css. */
+@media (min-width: 1200px) {
+.desk.v2 { padding: 0 42px 31px 46px; background: radial-gradient(ellipse 46px 200px at 100% 0, #2b1a0d 46%, #2b1a0d00) left top / 46px 200px no-repeat, radial-gradient(ellipse 42px 200px at 0 0, #2b1a0d 46%, #2b1a0d00) right top / 42px 200px no-repeat, url(./assets/v2-left.png) left top / 46px 100% no-repeat, url(./assets/v2-right.png) right top / 42px 100% no-repeat, url(./assets/v2-bottom.png) left bottom / 100% 31px no-repeat, linear-gradient(90deg, #2b1a0d, #2b1a0d00 36%, #2b1a0d00 54%, #2b1a0d) 58% top / 236px 93px no-repeat, url(./assets/v2-head.png) 58% top / 236px 93px no-repeat, #2b1a0d; }
+.v2 .deco.leaves { display: none; }
+.v2 .deco.lamp { display: none; }
+.desk.v2 .main { background: none; padding: 0; border-radius: 0; }
+.desk.v2 .topbar { height: 93px; padding-left: 28px; color: #fff; }
+.v2 .logo circle { fill: #14301c; stroke: #fff; stroke-width: 3; }
+.v2 .logo path:nth-of-type(1) { fill: #f3efdc; }
+.v2 .logo path:nth-of-type(2) { stroke: #14301c; }
+.v2 .logo path:nth-of-type(3) { display: none; }
+.desk.v2 .title { color: #fff; border-color: #ffffff40; }
+.desk.v2 .motto { color: #f5dfa8; border-bottom: 2px solid #e8cd8a55; padding-bottom: 3px; }
+.desk.v2 .live { border: 1px solid #ffffff30; }
+.desk.v2 .plain { color: #fff; border-color: #ffffff30; }
+.desk.v2 .topbar time { border-color: #ffffff30; margin-right: 0; padding-right: 42px; }
+
+/* one cream sheet under the header */
+.v2 .sheet { flex: 1; min-height: 0; display: flex; flex-direction: column; background: #fefbf4; border-radius: 18px; padding: 16px 16px 9px 18px; }
+.desk.v2 .stats { margin: 0 0 14px; gap: 19px; }
+.desk.v2 .stats div { height: 111px; grid-template-columns: 66px 1fr; grid-template-rows: auto auto auto; column-gap: 24px; padding: 0 20px; }
+.desk.v2 .stats i { grid-row: 1 / 4; width: 66px; height: 66px; align-self: start; margin-top: 6px; }
+.desk.v2 .stats b { font-size: 40px; }
+.desk.v2 .stats span { font: 700 18px/1.25 var(--serif2); text-transform: capitalize; }
+.desk.v2 .stats small { font-size: 13.5px; }
+.desk.v2 .stats .sprig { width: 74px; right: 8px; opacity: .8; }
+
+.desk.v2 .row { grid-template-columns: 914fr 611fr; gap: 18px; }
+.desk.v2 #queue, .desk.v2 #walkin { border-color: #d8ceb4; border-radius: 20px; }
+.desk.v2 #queue { background: linear-gradient(#04291a 80px, #fcf9f1 80px); }
+.desk.v2 #walkin { background: linear-gradient(#04291a 80px, #fefbf4 80px); }
+.v2 .qtop { height: 63px; }
+.v2 .qbody { background: #fcf9f1; border-radius: 22px 22px 0 0; }
+.v2 .qbody > .sprig { display: none; }
+.desk.v2 .empty img { width: 278px; height: 180px; }
+.desk.v2 .empty p { margin: 14px 0 0; font: 700 30px/1.2 var(--serif2); }
+.desk.v2 .empty small { font-size: 18px; margin-bottom: 8px; }
+
+.desk.v2 #walkin { padding: 0; }
+.desk.v2 #walkin h2 { height: 63px; margin: 0; padding-left: 24px; background: none; color: #fff; }
+.desk.v2 #walkin > .sprig { color: #5f7f5f; top: -4px; }
+.desk.v2 .walkin { flex: 1; align-content: start; padding: 14px 23px 0; border-radius: 20px 20px 0 0; background: #fefbf4; grid-template-columns: 266fr 274fr; }
+.desk.v2 .walkin em { color: var(--ink); }
+.desk.v2 .field input, .desk.v2 .field select { height: 43px; }
+.desk.v2 .walkin .primary { background: linear-gradient(#0d3f27, #04291a); font: 600 18px var(--serif2); }
+.desk.v2 .tagline { grid-template-columns: repeat(4, 1fr); margin: 0; padding: 9px 23px 13px; border-radius: 0; background: #fefbf4; }
+.desk.v2 .tagline span { gap: 9px; padding: 10px 0; background: #faf0df; }
+.desk.v2 .tagline span:first-child { border-radius: 12px 0 0 12px; }
+.desk.v2 .tagline span:last-child { border-radius: 0 12px 12px 0; }
+
+.desk.v2 #floor { margin-top: 12px; height: 301px; }
+.v2 .floorhead { height: 55px; }
+.desk.v2 .legend { margin-right: 24px; }
+.desk.v2 .legend i.called { background: #0b70c0; }
+.desk.v2 .legend i.occupied { background: #f8861c; }
+.desk.v2 .view { min-height: 36px; height: 36px; display: inline-flex; align-items: center; gap: 8px; margin-right: auto; padding: 0 16px; border: 1.5px solid #2f5132; border-radius: 8px; background: #fff; color: var(--ink); font-weight: 700; cursor: pointer; }
+.desk.v2 .floorhead .ghost { border-radius: 8px; }
+.desk.v2 .fit { background: radial-gradient(ellipse 60% 90% at 50% 20%, #c9782f66, #0000), repeating-linear-gradient(90deg, #0000 0 163px, #1c0c0366 163px 165px), repeating-linear-gradient(0deg, #6b3a18 0 23px, #3f1f0a 23px 25px, #7a451e 25px 48px, #3f1f0a 48px 50px); border-color: #3a1c08; }
+.desk.v2 .bulb { display: none; }
+.desk.v2 .room .link { display: none; } /* Remove stays available in the list view */
+.desk.v2 .called .top { box-shadow: 0 0 14px 3px #f7b52b55, 0 10px 16px #0006; }
+.desk.v2 .called .state { background: #0b70c0; border-color: #8fd0ff; color: #fff; }
+.desk.v2 .occupied .state { background: #f8861c; border-color: #ffc58a; color: #2b1400; } /* same orange as the legend */
+.desk.v2 .door { background: linear-gradient(#14432a, #062416); border-color: #c9a04f; padding: 3px 0; font-size: 11px; width: 204px; }
+.desk.v2 .door::before { content: '↑'; display: block; margin: 0; color: #f0cf7a; font-size: 18px; line-height: 1; }
+.desk.v2 .door::after { content: none; }
+.v2 .plantimg { width: 64px; }
+.v2 .plantimg.at0 { content: url(./assets/v2-plant-tl.png); }
+.v2 .plantimg.at1 { content: url(./assets/v2-plant-tr.png); width: 70px; }
+.v2 .plantimg.at2 { content: url(./assets/v2-plant-bl.png); }
+.v2 .plantimg.at3 { content: url(./assets/v2-plant-br.png); }
+.v2 .plantimg.at4 { display: none; }
+
+/* list view: a card per table */
+.desk.v2 .list .fit { border: 0; border-radius: 0; box-shadow: none; background: none; }
+.desk.v2 .list .room { min-height: 0; }
+.desk.v2 .list .room ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; padding: 2px 6px; }
+.desk.v2 .list .room li { --c: #1e5b24; display: grid; grid-template-columns: 1fr auto; align-content: space-between; align-items: center; gap: 12px 8px; min-height: 108px; padding: 14px 16px; border: 1px solid #e6dcc6; border-left: 6px solid var(--c); border-radius: 14px; background: #fff; box-shadow: 0 2px 8px #5a3a1614; }
+.desk.v2 .list .room li.called { --c: #0b70c0; }
+.desk.v2 .list .room li.occupied { --c: #f8861c; }
+.desk.v2 .list .setting { width: auto !important; height: auto; zoom: 1; margin: 0; justify-self: start; }
+.desk.v2 .list .spot, .desk.v2 .list .door, .desk.v2 .list ~ .plantimg, .desk.v2 .list .plantimg { display: none; }
+.desk.v2 .list .top { position: static; translate: none; width: auto !important; height: auto; display: flex; align-items: baseline; gap: 10px; border: 0; background: none; box-shadow: none; color: var(--ink); text-shadow: none; }
+.desk.v2 .list .top b { font: 700 24px/1 var(--serif2); }
+.desk.v2 .list .top small { color: #5b6b5f; }
+.desk.v2 .list .state { margin: 0; box-shadow: none; justify-self: end; }
+.desk.v2 .list .room li .actions { grid-column: 1 / -1; justify-content: space-between; margin: 0; min-height: 34px; }
+.desk.v2 .list .room .ghost { border: 1px solid #d8ceb4; box-shadow: none; }
+.desk.v2 .list .room .link { display: inline; margin-left: auto; box-shadow: none; }
+}
+@media (max-width: 1199px) { .v2 .view { display: none; } .desk .stats small { display: none; } .desk.v2 .empty p { font-size: 21px; } }
+/* keep the table buttons clear of the Entrance arch */
+@media (min-width: 1200px) {
+  .desk.v2 .setting { margin-top: -8px; }
+  .desk.v2 .room li .actions { margin-top: 6px; }
+  .desk.v2 .door { padding: 4px 0 3px; line-height: 16px; }
+  .desk.v2 .door::before { display: inline; margin-right: 8px; font-size: 14px; }
+  .desk.v2 .list .setting { margin-top: 0; }
+  .desk.v2 .list .room li .actions { margin-top: 0; }
+}
+/* queue: a called group is blue, like the legend and the floor */
+.desk.v2 .queue li.called { background: #e3eef8; }
+.desk.v2 .queue li.called .tag { background: #0b70c0; color: #fff; }
+.desk.v2 .queue li.late { background: #fdecdc; }
+@media (min-width: 1200px) { .desk.v2 .called .top { box-shadow: 0 0 0 3px #0b70c0, 0 10px 16px #0006; } } /* table ring matches the Called blue */
